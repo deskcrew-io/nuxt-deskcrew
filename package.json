@@ -1,6 +1,6 @@
 {
   "name": "@deskcrew/nuxt",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Nuxt module that adds the DeskCrew support widget (live chat, instant answers and a help center) to every page.",
   "keywords": [
     "nuxt",
